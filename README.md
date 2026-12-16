@@ -18,7 +18,7 @@ I work across **application security, offensive security, security automation, a
 
 I contribute to open source security tools:
 
-- [Metasploit Framework](https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3Akx7m2qd+is%3Amerged) (11 merged PRs), plus Metasploit Payloads, Recog and rex-arch
+- [Metasploit Framework](https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3Akx7m2qd+is%3Amerged) (10+ merged PRs), plus Metasploit Payloads, Recog and rex-arch
 - [LibAFL](https://github.com/AFLplusplus/LibAFL/pulls?q=is%3Apr+author%3Akx7m2qd+is%3Amerged) (1 merged PR)
 
 ## Building
