@@ -3,16 +3,23 @@
 <table width="100%">
 <tr>
 <td align="left">
-<strong>Security Engineer.</strong> Building, breaking, and securing.
+<strong>Cybersecurity intern and CS student.</strong> Building, breaking, and securing.
 </td>
 <td align="right">
-<a href="https://www.linkedin.com/in/karan-deep-m-12082006m/">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/karandeep-m-security/">LinkedIn</a> ·
 <a href="https://github.com/kx7m2qd">GitHub</a>
 </td>
 </tr>
 </table>
 
 I work across **application security, offensive security, security automation, and DevSecOps.**
+
+## Open Source
+
+I contribute to open source security tools:
+
+- [Metasploit Framework](https://github.com/rapid7/metasploit-framework/pulls?q=is%3Apr+author%3Akx7m2qd+is%3Amerged) (11 merged PRs), plus Metasploit Payloads, Recog and rex-arch
+- [LibAFL](https://github.com/AFLplusplus/LibAFL/pulls?q=is%3Apr+author%3Akx7m2qd+is%3Amerged) (1 merged PR)
 
 ## Building
 
@@ -25,6 +32,7 @@ I work across **application security, offensive security, security automation, a
 
 <p>
 <img src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+<img src="https://img.shields.io/badge/Ruby-161B22?style=flat&logo=ruby&logoColor=CC342D" alt="Ruby" />
 <img src="https://img.shields.io/badge/Java-161B22?style=flat&logo=openjdk&logoColor=ED8B00" alt="Java" />
 <img src="https://img.shields.io/badge/C++-161B22?style=flat&logo=cplusplus&logoColor=00599C" alt="C++" />
 <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
